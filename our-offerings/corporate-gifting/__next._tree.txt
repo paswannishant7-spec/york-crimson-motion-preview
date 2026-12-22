@@ -1,0 +1,6 @@
+:HL["/york-crimson-motion-preview/_next/static/css/23db0f770821ccb1.css","style"]
+:HL["/york-crimson-motion-preview/_next/static/css/ba4bdcddfd6b7ec3.css","style"]
+:HL["/york-crimson-motion-preview/brand/york-dark.webp","image",{"media":"(prefers-reduced-motion: no-preference)"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"segments","t":"c","k":"our-offerings/corporate-gifting","s":["_not-found","_global-error","apple-icon.png","icon.png","robots.txt"]},"h":65600,"c":"$Q2"}]]
+0:{"b":"yv4CWetPkDvnJahmASTH_","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
